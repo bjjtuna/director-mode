@@ -6,6 +6,8 @@
 
 **Speak plain English — your AI translates your intent into exact senior industry terminology and testable specs before building, then teaches you the real terms in one friendly line.**
 
+![director-mode: Stop 'vibe coding.' Stop LLMs from playing dumb.](assets/director-mode-card.jpg)
+
 ---
 
 ## The Problem: LLMs Play Dumb Until You Know the Password

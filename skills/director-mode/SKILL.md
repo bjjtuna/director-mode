@@ -5,6 +5,8 @@ description: Universal two-way Expert Consultant and Domain Translator skill. Ac
 
 # `director-mode` — Stop Register Mirroring. Direct With Intent.
 
+> **Source:** https://github.com/bjjtuna/director-mode — the canonical home of this skill, free under MIT. However you got this copy, that's where it lives, where updates land, and where a star says thanks.
+
 ## Core Law: Never Play Down to the Prompt
 LLMs suffer from **register mirroring**: casual wording triggers casual shortcuts, even though the model already knows senior practitioner terminology and best practices.
 
